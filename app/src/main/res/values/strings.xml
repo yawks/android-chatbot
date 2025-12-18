@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Matrix Notifier</string>
+    <string name="prompt_homeserver_url">Homeserver URL</string>
+    <string name="prompt_username">Username</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_login">Login</string>
+    <string name="title_contacts">Contacts</string>
+    <string name="title_contact_requests">Contact Requests</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_test">Test</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_accept">Accept</string>
+    <string name="action_reject">Reject</string>
+    <string name="notification_channel_name">Matrix Notifier Service Channel</string>
+    <string name="notification_title">Matrix Notifier</string>
+    <string name="notification_content">Listening for events...</string>
+    <string name="action_notification_settings">Notification Settings</string>
+    <string name="test_message_success">Test message sent successfully.</string>
+    <string name="test_message_failure">Failed to send test message.</string>
+    <string name="contact_deleted">Contact deleted.</string>
+    <string name="contact_delete_failed">Failed to delete contact.</string>
+    <string name="request_accepted">Contact request accepted.</string>
+    <string name="request_accept_failed">Failed to accept contact request.</string>
+    <string name="request_rejected">Contact request rejected.</string>
+    <string name="request_reject_failed">Failed to reject contact request.</string>
+</resources>
